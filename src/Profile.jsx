@@ -7,13 +7,13 @@ export default function Profile() {
   const navigate = useNavigate()
   const state = location.state
 
-  // Use state if provided; otherwise, try to load the last signed-in user.
+  
   const data = state?.email
     ? state
     : JSON.parse(localStorage.getItem('popx-user') || 'null')
 
   useEffect(() => {
-    // If someone lands on /profile without user data, redirect back to the landing page.
+    
     if (!data?.email) {
       navigate('/', { replace: true })
     }

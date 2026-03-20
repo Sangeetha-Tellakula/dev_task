@@ -13,13 +13,13 @@ export default function Signup() {
   function handleSubmit(event) {
     event.preventDefault()
 
-    // Store user data locally so login can retrieve it later.
+  
     localStorage.setItem(
       'popx-user',
       JSON.stringify({ name: fullName, email })
     )
 
-    // Navigate to the Profile page and pass along the user info.
+    
     navigate('/profile', {
       state: {
         name: fullName,

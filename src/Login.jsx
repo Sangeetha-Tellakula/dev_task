@@ -9,8 +9,6 @@ export default function Login() {
   function handleSubmit(event) {
     event.preventDefault()
 
-    // In a real app you would authenticate here.
-    // For now, read stored user info (if available) and navigate to profile.
     const stored = JSON.parse(localStorage.getItem('popx-user') || 'null')
     const name = stored?.email === email ? stored.name : email.split('@')[0]
 
